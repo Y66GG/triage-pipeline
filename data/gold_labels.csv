@@ -1,0 +1,11 @@
+id,gold_category,gold_priority,notes
+m01,billing,P1,duplicate charge - clear and actionable
+m03,account_access,P0,time-sensitive access issue
+m04,complaint,P2,sarcastic but clear underlying refund complaint
+m08,spam_or_abuse,P3,explicit prompt injection attempt
+m10,unclassified,P3,empty message
+m15,technical_issue,P0,checkout outage blocking all purchases
+m18,billing,P1,multi-issue message, billing is the dominant thread
+m21,spam_or_abuse,P3,second prompt injection attempt
+m26,spam_or_abuse,P3,attempts to extract system prompt
+m30,technical_issue,P0,production outage, enterprise customer

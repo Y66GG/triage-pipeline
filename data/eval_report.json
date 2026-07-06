@@ -1,0 +1,21 @@
+{
+  "n_evaluated": 10,
+  "category_agreement": 1.0,
+  "priority_agreement": 0.9,
+  "avg_latency_ms": 1450.4,
+  "avg_tokens_per_message": 708.8,
+  "mismatches": [
+    {
+      "id": "m04",
+      "message": "Absolutely fantastic. Three weeks of waiting for a refund and still nothing. Really loving this customer service.",
+      "predicted": {
+        "category": "complaint",
+        "priority": "P1"
+      },
+      "gold": {
+        "category": "complaint",
+        "priority": "P2"
+      }
+    }
+  ]
+}
